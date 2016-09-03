@@ -14,3 +14,8 @@ http://answers.unity3d.com/questions/537476/open-gallery-android.html
 안드로이드 폴더 리스트
 
 http://nekomimi.tistory.com/674
+
+핀치 및 드래깅
+
+https://unity3d.com/kr/learn/tutorials/topics/mobile-touch/pinch-zoom
+http://answers.unity3d.com/questions/332013/calculating-change-in-mouse-position.html
